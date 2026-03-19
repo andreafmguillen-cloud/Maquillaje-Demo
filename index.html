@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Haute Perfumerie & Cosmetics</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">AURA</div>
+            <ul class="nav-links">
+                <li><a href="#fragrances">Fragrances</a></li>
+                <li><a href="#makeup">Maquillaje</a></li>
+                <li><a href="#skincare">Skincare</a></li>
+                <li><a href="#about">La Maison</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="icon-btn cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                </button>
+            </div>
+            <div class="mobile-menu-btn">
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="line-1">La Esencia</span>
+                <span class="line-2">Del <i>Lujo</i></span>
+            </h1>
+            <p class="hero-subtitle">Descubre una nueva dimensión de belleza y fragancia. Creado para los espíritus más exigentes.</p>
+            <button class="cta-btn primary">
+                Explorar Colección
+                <span class="btn-arrow">→</span>
+            </button>
+        </div>
+        
+        <!-- 3D Canvas Container -->
+        <div id="webgl-container"></div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Categories Section -->
+    <section class="categories" id="fragrances">
+        <div class="section-header">
+            <h2 class="section-title">Colecciones Exquisitas</h2>
+            <div class="section-line"></div>
+        </div>
+        
+        <div class="category-grid">
+            <div class="category-card" data-speed="1">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Perfumes">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Alta Perfumería</h3>
+                    <button class="text-link">Descubrir</button>
+                </div>
+            </div>
+            
+            <div class="category-card transform-down" data-speed="1.2">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a1c8e4789ebf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Makeup">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Maquillaje Icónico</h3>
+                    <button class="text-link">Descubrir</button>
+                </div>
+            </div>
+            
+            <div class="category-card" data-speed="1.1">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Skincare">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Skincare Avanzado</h3>
+                    <button class="text-link">Descubrir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestseller Spotlight -->
+    <section class="spotlight">
+        <div class="spotlight-bg"></div>
+        <div class="spotlight-container">
+            <div class="spotlight-image-container">
+                <div class="spotlight-image-canvas"></div>
+                <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Lumière" class="spotlight-img">
+            </div>
+            <div class="spotlight-text">
+                <span class="overline">Novedad Exclusiva</span>
+                <h2><i>Lumière</i> d'Or</h2>
+                <p>Nuestra nueva fragancia insignia captura la luz del sol en un frasco. Notas de jazmín salvaje, ámbar líquido y toques de bergamota italiana.</p>
+                <div class="price">245 €</div>
+                <button class="cta-btn outline">Añadir al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 class="logo-large">AURA</h2>
+                <p>La máxima expresión de la belleza moderna y la perfumería clásica.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Boutique</h4>
+                    <ul>
+                        <li><a href="#">Fragancias</a></li>
+                        <li><a href="#">Maquillaje</a></li>
+                        <li><a href="#">Cuidado Facial</a></li>
+                        <li><a href="#">Regalos</a></li>
+                    </ul>
+                </div>
+                <div class="link-group">
+                    <h4>Maison</h4>
+                    <ul>
+                        <li><a href="#">Nuestra Historia</a></li>
+                        <li><a href="#">Sostenibilidad</a></li>
+                        <li><a href="#">Boutiques</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Beauty. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#">Insta</a>
+                <a href="#">TikTok</a>
+                <a href="#">Pinterest</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts CDN -->
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Three.js for 3D Elements -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Main JS -->
+    <script src="main.js"></script>
+</body>
+</html>
